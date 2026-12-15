@@ -1,19 +1,19 @@
 class Staywoke < Formula
   desc "Keep your Mac awake only while AI agents are working"
   homepage "https://github.com/rjmorales13/staywoke"
-  version "1.0.7"
+  version "1.0.8"
   license "MIT"
 
   depends_on macos: :sonoma
 
   on_arm do
-    url "https://github.com/rjmorales13/staywoke/releases/download/v1.0.7/staywoke-v1.0.7-arm64.tar.gz"
-    sha256 "f9191b5c29b7c9204cda3d6aeaf25971b48b5b87bc2d235c243c6cb2f20dfbac"
+    url "https://github.com/rjmorales13/staywoke/releases/download/v1.0.8/staywoke-v1.0.8-arm64.tar.gz"
+    sha256 "69eceac31879645874cbc4ec7fcd897d8927e110d05f7ef88ce09b7091cc941d"
   end
 
   on_intel do
-    url "https://github.com/rjmorales13/staywoke/releases/download/v1.0.7/staywoke-v1.0.7-x86_64.tar.gz"
-    sha256 "614cfc6556ef6583054d8335ec7d9c60b53eb9285b02e24f25a88459e5f45081"
+    url "https://github.com/rjmorales13/staywoke/releases/download/v1.0.8/staywoke-v1.0.8-x86_64.tar.gz"
+    sha256 "7431d09278c4dd7464f40ce4fc08063e82dbac607b15ae76eceb04e3f5e30128"
   end
 
   def install
